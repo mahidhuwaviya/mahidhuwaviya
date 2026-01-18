@@ -8,8 +8,6 @@
 As a BCA student at Amity University and a passionate full-stack developer, I’ve built and refined several real-world applications that reflect my love for backend architecture, scalable systems, and clean code. Here’s a snapshot of my journey so far:
 
 ### 🧩 Internship Projects (Edu-versity x Wipro DICE ID)
-- **Task Manager App**  
-  MERN-based productivity tool with JWT authentication, role-based access, and MongoDB aggregation pipelines.
 
 - **E-Commerce Platform**  
   Built cart, payment, and admin dashboard features using React, Redux, and Express. Integrated Firebase for secure login.
