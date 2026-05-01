@@ -9,7 +9,7 @@ As a BCA student at Amity University and a passionate full-stack developer, I’
 
 ### 🧩 Internship Projects (Edu-versity x Wipro DICE ID)
 
-- **E-Commerce Platform**  
+- **Food-delivery Platform**  
   Built cart, payment, and admin dashboard features using React, Redux, and Express. Integrated Firebase for secure login.
 
 - **Chat App**  
