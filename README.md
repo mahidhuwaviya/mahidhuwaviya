@@ -1,34 +1,46 @@
-<h1 align="center">Hi 👋, I'm Mahi Dhuwaviya</h1>
-<h3 align="center">A passionate Backend developer</h3>
+# Hi, I'm Mahi Dhuwaviya 👋
 
-- 🌱 I’m currently learning **J2EE**
+**Full-stack and backend developer** from Indore, India, currently interning at **Viionn Labs**.
 
-- ## 🚀 Projects I've Worked On
+I add features to live client platforms, fix bugs and release updates safely. I mostly work with React, Next.js, Node.js, FastAPI and Postgres, and I'm comfortable with Java and Spring Boot too.
 
-As a BCA student at Amity University and a passionate full-stack developer, I’ve built and refined several real-world applications that reflect my love for backend architecture, scalable systems, and clean code. Here’s a snapshot of my journey so far:
+[Portfolio](https://mahidhuwaviya.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/mahi-jain-b372022a6/) · [Email](mailto:mahi.dhuwaviya.04@gmail.com)
 
-### 🧩 Internship Projects (Edu-versity x Wipro DICE ID)
+## Experience
 
-- **Food-delivery Platform**  
-  Built cart, payment, and admin dashboard features using React, Redux, and Express. Integrated Firebase for secure login.
+**Full-Stack Developer Intern, Viionn Labs** (Sep 2026 – Present)
+- **CaseBasix**, a consulting-interview prep platform: built features including shared-account detection, a readiness quiz with a PDF report, and coaching-booking tools. *Next.js, Payload CMS, Stripe, Playwright*
+- **True North**, a life-planning web app: audited the live app, fixed a bug that could wipe a user's 5-year plan, and added multi-year support. *React, Supabase*
 
-- **Chat App**  
-  Real-time messaging app using Socket.IO, Express, and MongoDB, with secure user sessions and scalable architecture.
+**Web Developer Intern, VVDx** (Jun 2026 – Aug 2026)
+- Worked on web interfaces, mobile apps and API integration for VVDx Live and VVDx Kudos. *Next.js, React Native, Expo*
 
-### 🔧 Currently Building
-- **J2EE Enterprise Backend**  
-  Developing a robust backend using Servlets, JSP, and JDBC to demonstrate enterprise-level architecture and deployment.
+**Java Intern (Industrial Training), Ypsilon IT Solutions** (Oct 2025 – Nov 2025)
+- Built the backend for Health Tracker, below. *Java, Spring Boot*
+
+## Projects
+
+| Project | What it does | Built with | Links |
+|---|---|---|---|
+| **Pulse: AI Finance Assistant** | Answers plain-English questions from a company's own books, with sources. AI agents only suggest actions; a person approves each one. Planned, tested and deployed by me, and built with an AI coding assistant. | FastAPI, React, TypeScript, Supabase, Docker | [Live](https://pulsefinance.duckdns.org) |
+| **Health Tracker** | Logs meals, water, workouts and walks on one dashboard, with JWT cookie auth and Google login. | Java, Spring Boot, Spring Security, PostgreSQL, React | [Live](https://health-tracker-app-frontend.vercel.app/) · [Backend](https://github.com/mahidhuwaviya/HealthTrackerApp-Backend) · [Frontend](https://github.com/mahidhuwaviya/HealthTrackerApp-Frontend) |
+| **VisualHunt** | Identifies a product from a photo, then finds real shopping listings for it. Includes a streaming chat assistant. | FastAPI, Gemini, Groq, React, TypeScript | [Code](https://github.com/mahidhuwaviya/VisualSearchProject) |
+| **Real-time Chat App** | One-to-one messaging. Messages are saved first, then delivered live. | Node.js, Express, Socket.io, MongoDB, React | [Code](https://github.com/mahidhuwaviya/Project2-ChaptApp) |
+
+## Tech stack
+
+- **Languages:** Java, TypeScript, JavaScript, Python, SQL
+- **Backend:** Spring Boot, Spring Security, Node.js, Express, FastAPI
+- **Frontend and mobile:** React, Next.js, Tailwind CSS, React Native, Expo
+- **Databases:** PostgreSQL, Supabase, MySQL, MongoDB
+- **Tools:** Git, GitHub Actions, Docker, Vercel, Playwright, Postman
+
+## Education and awards
+
+- **Bachelor of Computer Applications**, Amity University Online (2023 – 2026), CGPA 8.40/10
+- **Generative AI Award**, Google Cloud Hackathon (Jan 2026)
+- **J2EE Certification** (2025) and **C/C++ Certification** (2025), Universal Informatics
 
 ---
 
-📌 *Most of these projects are available in my pinned repositories. Feel free to explore, fork, or reach out if you'd like to collaborate!*
-
-- 📫 How to reach me **mahi.dhuwaviya.04@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/mahi-jain-b372022a6" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mahi-jain-b372022a6" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+I'm open to full-stack and backend roles. The best way to reach me is [mahi.dhuwaviya.04@gmail.com](mailto:mahi.dhuwaviya.04@gmail.com).
